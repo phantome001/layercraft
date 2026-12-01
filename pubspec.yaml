@@ -1,6 +1,6 @@
 name: layercraft
 description: A versioned Flutter architecture CLI for Clean Architecture and BLoC feature generation.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/phantome001/layercraft
 homepage: https://github.com/phantome001/layercraft
 issue_tracker: https://github.com/phantome001/layercraft/issues

@@ -1,3 +1,8 @@
+## 0.1.1
+
+- Corrected clean output to say `Removed` and `Would remove` instead of
+  `Created` and `Would create`. Generation behavior is unchanged.
+
 ## 0.1.0
 
 - Initial local MVP: Clean Architecture + BLoC templates.

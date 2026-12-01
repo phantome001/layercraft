@@ -221,8 +221,12 @@ void _printResult(
   required bool dryRun,
   required String verb,
 }) {
+  final removing = verb == 'remove';
   for (final path in result.created) {
-    stdout.writeln('${dryRun ? 'Would create' : 'Created'} $path');
+    final action = removing
+        ? (dryRun ? 'Would remove' : 'Removed')
+        : (dryRun ? 'Would create' : 'Created');
+    stdout.writeln('$action $path');
   }
   for (final path in result.updated) {
     stdout.writeln('${dryRun ? 'Would update' : 'Updated'} $path');
